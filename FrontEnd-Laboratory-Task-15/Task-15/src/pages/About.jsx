@@ -27,7 +27,7 @@ function About() {
           <div className="initial-avatar">AA</div>
           <div>
             <p className="card-kicker">WHO I AM</p>
-            <h2>Abhishek Agarwal</h2>
+            <h2>Piyush Joshi</h2>
             <p>
               I'm pursuing B.Tech in Computer Science. I am strengthening my
               programming fundamentals with Java and DSA while exploring

@@ -11,7 +11,7 @@ function App() {
         <div className="nav-inner">
           <NavLink to="/" end className="brand">
             <span className="brand-mark">AA</span>
-            <span>Abhishek<span className="brand-dot">.</span></span>
+            <span>Piyush<span className="brand-dot">.</span></span>
           </NavLink>
 
           <nav className="nav-links" aria-label="Main navigation">
@@ -38,7 +38,7 @@ function App() {
       </main>
 
       <footer className="footer">
-        <span>Abhishek Agarwal</span>
+        <span>Piyush Joshi</span>
         <span>Computer Science · Building and learning every day</span>
       </footer>
     </div>

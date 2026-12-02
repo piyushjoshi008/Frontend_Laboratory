@@ -5,7 +5,7 @@ function Home() {
     <section className="home-page">
       <div className="hero-copy">
         <p className="eyebrow"><span className="status-dot" /> COMPUTER SCIENCE STUDENT</p>
-        <h1>Hi, I'm <span>Abhishek</span>.<br />I build things with code.</h1>
+        <h1>Hi, I'm <span>Piyush</span>.<br />I build things with code.</h1>
         <p className="hero-description">
           I'm a B.Tech Computer Science student interested in Java development,
           Data Structures and Algorithms, and building useful web applications.
@@ -29,14 +29,14 @@ function Home() {
         <div className="code-window">
           <div className="window-dots"><i /><i /><i /></div>
           <pre><code><span className="code-purple">class</span> Developer {"{"}
-{"\n"}  <span className="code-blue">String</span> name = <span className="code-green">"Abhishek"</span>;
-{"\n"}  <span className="code-blue">String</span> focus = <span className="code-green">"Keep learning"</span>;
-{"\n"}
-{"\n"}  <span className="code-purple">void</span> build() {"{"}
-{"\n"}    practice();
-{"\n"}    createProjects();
-{"\n"}  {"}"}
-{"\n"}{"}"}</code></pre>
+            {"\n"}  <span className="code-blue">String</span> name = <span className="code-green">"Piyush"</span>;
+            {"\n"}  <span className="code-blue">String</span> focus = <span className="code-green">"Keep learning"</span>;
+            {"\n"}
+            {"\n"}  <span className="code-purple">void</span> build() {"{"}
+            {"\n"}    practice();
+            {"\n"}    createProjects();
+            {"\n"}  {"}"}
+            {"\n"}{"}"}</code></pre>
         </div>
         <p className="panel-note">Curiosity in. Code out.</p>
       </aside>
